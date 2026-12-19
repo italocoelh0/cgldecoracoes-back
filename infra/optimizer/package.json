@@ -1,0 +1,13 @@
+{
+  "name": "cgl-optimizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Normaliza imagens enviadas ao Directus: limita a 2560 px, converte para WebP (ou PNG com alfa), remove EXIF e substitui o arquivo mantendo o mesmo id.",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}
